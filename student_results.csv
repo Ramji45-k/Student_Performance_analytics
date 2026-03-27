@@ -1,0 +1,10 @@
+S.No,Student ID,Name,Study Hours,Attendance %,Mental Health,Sleep Hours,Part-time Job,Score,Category
+1,2312072,RAMJI,10,75,Good,7,Yes,100.0,GOOD
+2,2312057,ANTO,3,58,Good,7,Yes,53.13,WORST
+3,1912021,Hari,3,70,Good,8,No,56.75,WORST
+4,2312023,ramji,6,78,Good,6,Yes,82.53,GOOD
+5,2312023,ramji,6,78,Poor,6,Yes,78.58,AVERAGE
+6,2312023,ramji,6,78,Average,6,Yes,80.56,GOOD
+7,2312023,ramji,6,78,Average,6,No,80.46,GOOD
+8,2312023,ramji,6,78,Average,9,No,86.61,GOOD
+9,2312098,Hari,10,75,Good,7,Yes,100.0,GOOD
